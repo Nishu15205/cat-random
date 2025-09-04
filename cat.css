@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 80vh;
+    background-color: #EBD4CB;
+}
+
+h1{
+    font-size: 2.5 rem;
+    text-shadow: 2px 1px 2px #EBD4CB;
+}
+.image{
+    height: 350px;
+    width: 350px;
+    border: 20px solid #2C0703;
+    border-radius: 25px;
+
+}
+.btn{
+    padding: 10px;
+    margin-top: 30px;
+    background-color: #890620;
+    color: white;
+    border-radius: 10px;
+}
